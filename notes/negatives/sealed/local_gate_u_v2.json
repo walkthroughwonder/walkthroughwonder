@@ -1,0 +1,69 @@
+{
+  "idea": "gate_u_v2 package (3) prove stop",
+  "problem": "Lane B METAPROMPT_NEXT_U_RUN",
+  "package": 3,
+  "package_name": "prove_stop",
+  "new_geometry": false,
+  "U_definition_unchanged": true,
+  "prediction_file": "PREDICT_gate_u_v2.txt",
+  "source_v1": "local_gate_u_v1.json",
+  "H": {
+    "1": 0.03125,
+    "2": 0.0615234375,
+    "3": 0.10866769547325103,
+    "4": 0.166839599609375
+  },
+  "G": {
+    "1": 0.0,
+    "2": 0.15072211898305277,
+    "3": 0.11619281073377818,
+    "4": 0.09676756737742147
+  },
+  "spectral_in_band_v1": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": false
+  },
+  "S_v1": [
+    1,
+    2,
+    3
+  ],
+  "argmax_H_in_S": 3,
+  "argmin_G_in_S": 1,
+  "U_v1": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false
+  },
+  "U_vol_unique_3_v1": false,
+  "U3_possible_while_1_in_S": false,
+  "why_package_1_cannot_help": "Cube/tesseract L changes only spectral_in_band of d=3,4 objects; H,G fixed; path13 keeps 1 in S; argmin G stays 1.",
+  "obstruction": "H and G come from huygens_gauss.py (R=8,t=6,r=2..6), not from open_cube/open_tesseract L. Scaling L cannot change H or G. Path13 spectral_in_band stays true in v1. G(1)=0.0 < G(2)=0.15072211898305277, G(3)=0.11619281073377818, G(4)=0.09676756737742147. So whenever 1\u2208S, unique argmin G in S is 1, never 3. U(M,3) requires unique max H AND unique min G at 3 among S. Impossible while 1\u2208S under this lock.",
+  "outcome": "U_CANNOT_AT_THIS_LOCK",
+  "unique_3": false,
+  "claim_3": false,
+  "hold": "HOLD",
+  "hold_lift": false,
+  "gate_status": "HOLD",
+  "clauses": {
+    "1": false,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": "CLOUD_PENDING_NOT_REQUIRED_FOR_PROVE_STOP"
+  },
+  "held": false,
+  "failure_mode_check": {
+    "overfitting": "guarded: quote sealed H/G/S only; no L chase",
+    "underfitting": "narrow: U(3) impossible while 1 in S under locked G",
+    "data_leakage": "did not edit U to fit",
+    "distribution_shift": "N/A no new run",
+    "concept_drift": "U_DEFINITION.md unchanged",
+    "label_noise": "G/H copied from local_gate_u_v1.json"
+  },
+  "prediction_held": true,
+  "close": "U_CANNOT_AT_THIS_LOCK. HOLD. Never CLAIM_3. Stop. Do not redefine U. Do not run a second scale package."
+}
