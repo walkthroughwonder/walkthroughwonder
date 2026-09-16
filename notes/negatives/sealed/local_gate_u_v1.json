@@ -1,0 +1,201 @@
+{
+  "u_definition_path": "/workspace/dim-preservation/U_DEFINITION.md",
+  "prediction": "local_gate_u_v1.json held iff U(M,3)=true AND U(M,1)=U(M,2)=U(M,4)=false AND NOT (U_vol unique-3).",
+  "prediction_file": "/workspace/dim-preservation/PREDICT_gate_u_v1.txt",
+  "meter_M": {
+    "type": "even-t RW return spectral ds",
+    "t_window": [
+      4,
+      12
+    ],
+    "centers": "mid centers (onset-sealed per object)"
+  },
+  "H_G_params": {
+    "R": 8,
+    "t": 6,
+    "r": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "source": "huygens_gauss.py"
+  },
+  "per_d": {
+    "1": {
+      "object": "path13",
+      "n": 13,
+      "n_centers_spectral": 13,
+      "n_centers_volume": 13,
+      "spectral_mean": 0.7357620134489521,
+      "spectral_min": 0.4224115509767413,
+      "spectral_max": 0.9252620929548514,
+      "spectral_in_band": true,
+      "band": [
+        0.5,
+        1.5
+      ],
+      "H": 0.03125,
+      "G": 0.0,
+      "volume_mean": 0.7066739388328921,
+      "volume_min": 0.4641630654510261,
+      "volume_max": 0.8735839051042352,
+      "volume_window": [
+        3,
+        4
+      ],
+      "volume_in_band": true,
+      "diam": 12,
+      "MATCH": "yes"
+    },
+    "2": {
+      "object": "open_square_a14",
+      "n": 196,
+      "mids": [
+        3,
+        7,
+        10,
+        13
+      ],
+      "n_centers_spectral": 16,
+      "n_centers_volume": 16,
+      "spectral_mean": 1.734283273679348,
+      "spectral_min": 1.645224155289801,
+      "spectral_max": 1.8505231983662862,
+      "spectral_in_band": true,
+      "band": [
+        1.7,
+        2.3
+      ],
+      "H": 0.0615234375,
+      "G": 0.15072211898305277,
+      "volume_mean": 1.445441977110941,
+      "volume_min": 1.2496933320459431,
+      "volume_max": 1.6487603817204715,
+      "volume_window": [
+        6,
+        7,
+        8
+      ],
+      "volume_in_band": false,
+      "diam": 26,
+      "MATCH": "yes"
+    },
+    "3": {
+      "object": "open_cube_L9",
+      "n": 729,
+      "coords": [
+        2,
+        4,
+        6
+      ],
+      "n_centers_spectral": 27,
+      "n_centers_volume": 27,
+      "spectral_mean": 2.5580102327233942,
+      "spectral_min": 2.437111533316575,
+      "spectral_max": 2.7968935308316487,
+      "spectral_in_band": true,
+      "band": [
+        2.5,
+        3.5
+      ],
+      "H": 0.10866769547325103,
+      "G": 0.11619281073377818,
+      "volume_mean": 1.769060910871327,
+      "volume_min": 1.7386830793219084,
+      "volume_max": 1.8247648419098301,
+      "volume_window": [
+        6,
+        7,
+        8
+      ],
+      "volume_in_band": false,
+      "diam": 24,
+      "MATCH": "yes"
+    },
+    "4": {
+      "object": "open_tesseract_L5",
+      "n": 625,
+      "mids2": [
+        1,
+        2
+      ],
+      "centers": [
+        156,
+        157,
+        161,
+        162,
+        181,
+        182,
+        186,
+        187,
+        281
+      ],
+      "n_centers_spectral": 9,
+      "n_centers_volume": 9,
+      "spectral_mean": 2.7187281990156458,
+      "spectral_min": 2.337570418796367,
+      "spectral_max": 3.111710972821223,
+      "spectral_in_band": false,
+      "band": [
+        3.5,
+        4.5
+      ],
+      "H": 0.166839599609375,
+      "G": 0.09676756737742147,
+      "volume_mean": 2.1177100602687933,
+      "volume_min": 2.1117190386892317,
+      "volume_max": 2.1366505083757326,
+      "volume_window": [
+        4,
+        5
+      ],
+      "volume_in_band": false,
+      "diam": 16,
+      "MATCH": "yes"
+    }
+  },
+  "U": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false
+  },
+  "U_vol": {
+    "1": true,
+    "2": false,
+    "3": false,
+    "4": false
+  },
+  "S": [
+    1,
+    2,
+    3
+  ],
+  "S_vol": [
+    1
+  ],
+  "argmax_H_in_S": 3,
+  "argmin_G_in_S": 1,
+  "argmax_H_in_S_vol": 1,
+  "argmin_G_in_S_vol": 1,
+  "U_vol_unique_3": false,
+  "clauses": {
+    "1": false,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": "FIL_cloud_Out244_529d8e7b_HOLD"
+  },
+  "held": false,
+  "gate_status": "HOLD",
+  "MATCH_note": "Z^d grid boxes treated as MATCH-yes ambient lattices diam large enough",
+  "not": [
+    "SAT",
+    "33",
+    "growers",
+    "claiming 3"
+  ],
+  "policy": "METAPROMPT_HOLD_LIFT.md"
+}

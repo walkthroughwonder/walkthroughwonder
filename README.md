@@ -103,6 +103,17 @@ research evidence.
 [Source](https://github.com/walkthroughwonder/fringe-plugin) ·
 [Release](https://github.com/walkthroughwonder/fringe-plugin/releases/tag/v1.1.0)
 
+## Negatives / methods (HOLD · never CLAIM_3)
+
+Honest sealed negatives from the observer 3+1 / dim-preservation line. HOLD. Never CLAIM_3. No mint.
+
+`HOLD` · `NEVER CLAIM_3` · `NO MINT`
+
+[Index](notes/negatives/)
+
+- [Dual Order: firing order is not spatial dimension](notes/negatives/dual-order-firing-order-is-not-spatial-dimension.md) — If “dimension” flips when you only change oldest-vs-newest firing, you measured a clock, not space.
+- [U-lock cannot unique at 3](notes/negatives/u-lock-cannot-unique-at-3.md) — Under the locked U, dimension 1 steals the G minimum; we refuse to redefine U to force a 3.
+
 ## Methods and disclosure
 
 - Claims are labeled by the strongest public evidence currently available.

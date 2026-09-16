@@ -1,0 +1,278 @@
+{
+  "idea": "Dual Order cannot unique-3",
+  "problem": 13,
+  "observer_axiom": 2,
+  "protocol": "Dual Order",
+  "public_name": null,
+  "cloud_title": null,
+  "new_rewrite": false,
+  "fourth_unique_odd_meter": false,
+  "mint": false,
+  "name_freeze": true,
+  "unique_3": false,
+  "claim_3": false,
+  "hold": "HOLD",
+  "hold_lift": false,
+  "gate": "HOLD",
+  "hold_lift_gate": "Huygens∩Gauss U remains the only HOLD_LIFT gate",
+  "theorem": "LRE bushy vs MRE path is the same sequential engine under a time/order relabeling, so Dual Order on Causal Firing Lag / Causal Shell Ratio cannot unique-3.",
+  "mre_path_time": "schedule, not spatial 3",
+  "prediction_file": "/workspace/dim-preservation/PREDICT_dual_order_cannot_unique3.txt",
+  "sources": {
+    "PREDICT": "/workspace/dim-preservation/PREDICT_dual_order_cannot_unique3.txt",
+    "Causal Firing Lag MostRecent": "/workspace/dim-preservation/local_causal_firing_lag_mostrecent.json",
+    "Causal Shell Ratio MostRecent": "/workspace/dim-preservation/local_causal_shell_ratio_mostrecent.json",
+    "pathPush Dual Order": "/workspace/dim-preservation/local_pathpush_dual_order.json",
+    "idEdge Dual Order": "/workspace/dim-preservation/local_idedge_dual_order.json",
+    "OBSERVER_AXIOMS axiom 2": "/workspace/dim-preservation/OBSERVER_AXIOMS.md"
+  },
+  "axiom_2": {
+    "file": "/workspace/dim-preservation/OBSERVER_AXIOMS.md",
+    "title": "Sequential thread versus multiway (Dual Order)",
+    "a": "An observer like us who insists on one sequential firing thread is not reading the multiway object: LeastRecent versus MostRecent on the same DAG is Dual Order ORDER-ARTIFACT, and LRE bushy versus MRE path is a tautology of that schedule, not a spatial dimension of the rewrite.",
+    "b": "Dual Order remains ORDER-ARTIFACT on Causal Firing Lag, Causal Shell Ratio, and Increment Mismatch TV for dim27 / chain27 / Flat 2D: MostRecent lag=0/0/0 and R=1.0/1.0/1.0 at the two-t windows (one event per causal depth; time is a path); Increment TV stays non-degenerate but the tree-tighter-than-2-ish split fails (chain tighter than dim, not than Flat 2D).",
+    "c_kill": "A restamp of those same three public meters, same trio, same two-t, no new names, in which MostRecent and LeastRecent recover the same non-degenerate class-versus-tree split at mid AND large. That would kill \"the schedule is the observer\" as stated here."
+  },
+  "parked_trio_MostRecent": {
+    "substrate": [
+      "dim27",
+      "chain27",
+      "flat2d"
+    ],
+    "match": "no",
+    "Causal Firing Lag": {
+      "source": "/workspace/dim-preservation/local_causal_firing_lag_mostrecent.json",
+      "unique_3": false,
+      "claim_3": false,
+      "verdict": "ORDER-ARTIFACT",
+      "overall_verdict": "ORDER-ARTIFACT",
+      "class_split": "ORDER-ARTIFACT: all three lag=0 at mid t=49 and large t=149; 2-ish does not strictly beat tree",
+      "lag_at": {
+        "mid": {
+          "t": 49,
+          "dim27": 0,
+          "chain27": 0,
+          "flat2d": 0,
+          "two_ish_beats_tree": false,
+          "dim_lt_flat": false,
+          "reversed": true
+        },
+        "large": {
+          "t": 149,
+          "dim27": 0,
+          "chain27": 0,
+          "flat2d": 0,
+          "two_ish_beats_tree": false,
+          "dim_lt_flat": false,
+          "reversed": true
+        }
+      }
+    },
+    "Causal Shell Ratio": {
+      "source": "/workspace/dim-preservation/local_causal_shell_ratio_mostrecent.json",
+      "unique_3": false,
+      "claim_3": false,
+      "verdict": "ORDER-ARTIFACT",
+      "overall_verdict": "ORDER-ARTIFACT",
+      "class_split": "ORDER-ARTIFACT: R=1.0 for all three at mid t=51 and large t=149; 2-ish does not strictly beat tree",
+      "R_at": {
+        "mid": {
+          "t": 51,
+          "dim27": 1.0,
+          "chain27": 1.0,
+          "flat2d": 1.0,
+          "two_ish_beats_tree": false,
+          "dim_gt_flat": false,
+          "reversed": true
+        },
+        "large": {
+          "t": 149,
+          "dim27": 1.0,
+          "chain27": 1.0,
+          "flat2d": 1.0,
+          "two_ish_beats_tree": false,
+          "dim_gt_flat": false,
+          "reversed": true
+        }
+      }
+    }
+  },
+  "pathPush": {
+    "source": "/workspace/dim-preservation/local_pathpush_dual_order.json",
+    "match": "yes",
+    "unique_3": false,
+    "claim_3": false,
+    "FAIL_CLOSED": false,
+    "verdict": "CONTROL_1LIKE_ORDER_ARTIFACT",
+    "lre_equals_mre": true,
+    "lre_equals_mre_note": "source has no lre_equals_mre key; quoted two-t lag/R/mismatch_n identical and unique match (mismatch_n=1) both orders",
+    "LeastRecent": {
+      "n_events": 150,
+      "tmax": 149,
+      "n_atoms": 3,
+      "n_edges": 2,
+      "max_lag": 0,
+      "path_like_one_event_per_depth": true,
+      "lag_at": {
+        "mid": {
+          "t": 49,
+          "lag": 0
+        },
+        "large": {
+          "t": 149,
+          "lag": 0
+        }
+      },
+      "R_at": {
+        "mid": {
+          "t": 51,
+          "R": 1.0,
+          "num": 1,
+          "den": 1
+        },
+        "large": {
+          "t": 149,
+          "R": 1.0,
+          "num": 1,
+          "den": 1
+        }
+      },
+      "mismatch_n_mid": 1,
+      "mismatch_n_large": 1
+    },
+    "MostRecent": {
+      "n_events": 150,
+      "tmax": 149,
+      "n_atoms": 3,
+      "n_edges": 2,
+      "max_lag": 0,
+      "path_like_one_event_per_depth": true,
+      "lag_at": {
+        "mid": {
+          "t": 49,
+          "lag": 0
+        },
+        "large": {
+          "t": 149,
+          "lag": 0
+        }
+      },
+      "R_at": {
+        "mid": {
+          "t": 51,
+          "R": 1.0,
+          "num": 1,
+          "den": 1
+        },
+        "large": {
+          "t": 149,
+          "R": 1.0,
+          "num": 1,
+          "den": 1
+        }
+      },
+      "mismatch_n_mid": 1,
+      "mismatch_n_large": 1
+    }
+  },
+  "idEdge": {
+    "source": "/workspace/dim-preservation/local_idedge_dual_order.json",
+    "match": "yes",
+    "unique_3": false,
+    "claim_3": false,
+    "FAIL_CLOSED": false,
+    "verdict": "CONTROL_1LIKE",
+    "lre_equals_mre": false,
+    "LeastRecent": {
+      "n_events": 150,
+      "tmax": 149,
+      "n_atoms": 13,
+      "n_edges": 12,
+      "max_lag": 137,
+      "path_like_one_event_per_depth": false,
+      "shape": "bushy",
+      "lag_at": {
+        "mid": {
+          "t": 49,
+          "lag": 45
+        },
+        "large": {
+          "t": 149,
+          "lag": 137
+        }
+      },
+      "R_at": {
+        "mid": {
+          "t": 5,
+          "R": 1.0,
+          "num": 12,
+          "den": 12
+        },
+        "large": {
+          "t": 12,
+          "R": 0.5,
+          "num": 6,
+          "den": 12
+        }
+      }
+    },
+    "MostRecent": {
+      "n_events": 150,
+      "tmax": 149,
+      "n_atoms": 13,
+      "n_edges": 12,
+      "max_lag": 0,
+      "path_like_one_event_per_depth": true,
+      "shape": "path-like",
+      "lag_at": {
+        "mid": {
+          "t": 49,
+          "lag": 0
+        },
+        "large": {
+          "t": 149,
+          "lag": 0
+        }
+      },
+      "R_at": {
+        "mid": {
+          "t": 51,
+          "R": 1.0,
+          "num": 1,
+          "den": 1
+        },
+        "large": {
+          "t": 149,
+          "R": 1.0,
+          "num": 1,
+          "den": 1
+        }
+      }
+    }
+  },
+  "prediction_check": {
+    "quoted_sealed_numbers": true,
+    "new_rewrite": false,
+    "claimed_unique_3": false,
+    "treated_MRE_path_time_as_spatial_3": false,
+    "hold_lift": false,
+    "kill": false
+  },
+  "verdict": "ORDER-ARTIFACT. unique_3 false. Dual Order cannot unique-3. MRE path-time is schedule, not spatial 3. Not a HOLD lift.",
+  "close": "unique_3 false. Dual Order cannot unique-3. MRE path-time is schedule, not spatial 3. HOLD.",
+  "prediction_held": true,
+  "not": [
+    "unique-3",
+    "HOLD lift",
+    "CLAIM_3",
+    "fourth meter",
+    "fourth public name",
+    "new rewrite",
+    "restamp dim27",
+    "restamp chain27",
+    "restamp Flat 2D",
+    "restamp Dual Order JSON stamps",
+    "overwrite PREDICT_dual_order_cannot_unique3.txt",
+    "overwrite slit / TI / Sierpinski / plane mesh / try3d / pathPush / idEdge / inventories / OBSERVER_AXIOMS / DISAGREEMENT_OBJECT / local_observer_split"
+  ]
+}
